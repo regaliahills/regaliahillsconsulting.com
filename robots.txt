@@ -1,0 +1,7 @@
+# Regalia Hills Consulting
+# Every crawler is welcome, including search engines and AI assistants
+# (Googlebot, Bingbot, OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot and others).
+User-agent: *
+Allow: /
+
+Sitemap: https://regaliahillsconsulting.com/sitemap.xml
